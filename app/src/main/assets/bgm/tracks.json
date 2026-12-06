@@ -1,0 +1,76 @@
+{
+  "jazz": {
+    "title": "Beautiful Dream",
+    "source": "Mixkit",
+    "id": "493",
+    "url": "https://assets.mixkit.co/music/493/493.mp3"
+  },
+  "lofi": {
+    "title": "Curiosity",
+    "source": "Mixkit",
+    "id": "480",
+    "url": "https://assets.mixkit.co/music/480/480.mp3"
+  },
+  "house": {
+    "title": "Deep House",
+    "source": "Mixkit",
+    "id": "744",
+    "url": "https://assets.mixkit.co/music/744/744.mp3"
+  },
+  "citypop": {
+    "title": "Pop 05",
+    "source": "Mixkit",
+    "id": "695",
+    "url": "https://assets.mixkit.co/music/695/695.mp3"
+  },
+  "rnb": {
+    "title": "Dim The Lights",
+    "source": "Mixkit",
+    "id": "97",
+    "url": "https://assets.mixkit.co/music/97/97.mp3"
+  },
+  "bossa": {
+    "title": "Latin Lovers",
+    "source": "Mixkit",
+    "id": "39",
+    "url": "https://assets.mixkit.co/music/39/39.mp3"
+  },
+  "wa": {
+    "title": "Onsen Ryokan",
+    "source": "Pixabay",
+    "author": "HarumachiMusic",
+    "url": "https://pixabay.com/music/folk-onsen-ryokan-363196/",
+    "license": "Pixabay Content License",
+    "note": "琴・笛の落ち着いた現代和風店内BGM"
+  },
+  "edm": {
+    "title": "Infected Mushroom Vibes",
+    "source": "Mixkit",
+    "id": "136",
+    "url": "https://assets.mixkit.co/music/136/136.mp3"
+  },
+  "celtic": {
+    "title": "Our Journey",
+    "source": "Mixkit",
+    "id": "1073",
+    "url": "https://assets.mixkit.co/music/1073/1073.mp3"
+  },
+  "classic": {
+    "title": "Skyline",
+    "source": "Mixkit",
+    "id": "601",
+    "url": "https://assets.mixkit.co/music/601/601.mp3"
+  },
+  "reggae": {
+    "title": "My Last Mojito",
+    "source": "Mixkit",
+    "id": "814",
+    "url": "https://assets.mixkit.co/music/814/814.mp3"
+  },
+  "rap": {
+    "title": "Hip Hop 02",
+    "source": "Mixkit",
+    "id": "738",
+    "url": "https://assets.mixkit.co/music/738/738.mp3"
+  }
+}
